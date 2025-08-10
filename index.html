@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="description" content="Hi! Nice to meet you, I'm Mikan." />
+        <title>M I K A N</title>
+        <link rel="stylesheet" href="style.css" />
+        <!-- <link
+            rel="stylesheet"
+            href="/components/DraggbleNavigationMenu/style.css"
+        />
+        <link
+            href="https://unpkg.com/boxicons@2.1.1/css/boxicons.min.css"
+            rel="stylesheet"
+        /> -->
+        <!--========== BOX ICONS ==========-->
+        <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/boxicons@latest/css/boxicons.min.css"
+        />
+
+        <!--========== CSS ==========-->
+        <link rel="stylesheet" href="components/assetsSidebar/css/styles.css" />
+        <link
+            rel="stylesheet"
+            href="components/assetsSidebar/css/toggleButton.css"
+        />
+        <link rel="stylesheet" href="./components/FlowImage/style.css" />
+
+        <link rel="stylesheet" href="./components/TypeWriter/typewriter.css" />
+        <link rel="stylesheet" href="./components/general/normalize.css" />
+
+        <link rel="icon" type="image/x-icon" href="./imgs/avatar.png" />
+    </head>
+    <body>
+        <!-- <nav>
+            <div class="nav-content">
+                <div class="toggle-btn">
+                    <i class="bx bx-plus"></i>
+                </div>
+                <span style="--i: 1">
+                    <a href="#"><i class="bx bx-home"></i></a>
+                </span>
+                <span style="--i: 2">
+                    <a href="#"><i class="bx bx-math"></i></a>
+                </span>
+                <span style="--i: 3">
+                    <a href="#"><i class="bx bxs-analyse"></i></a>
+                </span>
+                <span style="--i: 4">
+                    <a href="#"><i class="bx bxs-magic-wand"></i></a>
+                </span>
+                <span style="--i: 5">
+                    <a href="#"><i class="bx bx-brain"></i></a>
+                </span>
+            </div>
+        </nav> -->
+        <!-- <h1 id="typewriter">
+				Welcome to my portfolio!
+				<span class="cursor"></span>
+			</h1> -->
+        <!-- <div class="greatingBox">
+
+            <h1 id="mmikan">&lt;mmikan/&gt;</h1>
+            <p class="greetText">
+                Use the
+                <span class="bold">left-side button</span>
+                to move around.
+            </p>
+            <p class="greetText bold">Have fun!</p>
+        </div> -->
+        <!--========== HEADER ==========-->
+        <header class="nav_header">
+            <div class="nav_header__container">
+                <img src="./imgs/avatar.png" alt="" class="nav_header__img" />
+
+                <a href="#" class="nav_header__logo">mmikan.dev</a>
+
+                <div class="nav_header__search">
+                    <input
+                        id="searchbar"
+                        type="search"
+                        placeholder="Search"
+                        class="nav_header__input"
+                    />
+                    <i class="bx bx-search nav_header__icon"></i>
+                </div>
+
+                <div class="nav_header__toggle">
+                    <button
+                        id="nav_header-toggle"
+                        class="menu"
+                        onclick="this.classList.toggle('opened');this.setAttribute('aria-expanded', this.classList.contains('opened'))"
+                        aria-label="Main Menu"
+                    >
+                        <svg
+                            id="toggleHeader"
+                            viewBox="0 0 100 100"
+                            width="30"
+                            height="30"
+                            preserveAspectRatio="xMidYMid meet"
+                            style="overflow: visible"
+                        >
+                            <path
+                                class="line line1"
+                                d="M 20,29.000046 H 80.000231 C 80.000231,29.000046 94.498839,28.817352 94.532987,66.711331 94.543142,77.980673 90.966081,81.670246 85.259173,81.668997 79.552261,81.667751 75.000211,74.999942 75.000211,74.999942 L 25.000021,25.000058"
+                            />
+                            <path class="line line2" d="M 20,50 H 80" />
+                            <path
+                                class="line line3"
+                                d="M 20,70.999954 H 80.000231 C 80.000231,70.999954 94.498839,71.182648 94.532987,33.288669 94.543142,22.019327 90.966081,18.329754 85.259173,18.331003 79.552261,18.332249 75.000211,25.000058 75.000211,25.000058 L 25.000021,74.999942"
+                            />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!--========== NAV ==========-->
+        <div class="nav" id="navbar">
+            <nav class="nav__container">
+                <div>
+                    <a href="#" class="nav__link nav__logo">
+                        <i class="bx bxs-star nav__icon"></i>
+                        <span class="nav__logo-name">mmikan</span>
+                    </a>
+
+                    <div class="nav__list">
+                        <div class="nav__items">
+                            <h3 class="nav__subtitle">sections</h3>
+
+                            <a href="#hook" class="nav__link active scroll">
+                                <i class="bx bx-home nav__icon"></i>
+                                <span class="nav__name">home</span>
+                            </a>
+
+                            <a href="#skills" class="nav__link scroll">
+                                <i class="bx bx-command nav__icon"></i>
+                                <span class="nav__name">skills</span>
+                            </a>
+
+                            <a href="#" class="nav__link">
+                                <i class="bx bx-pen nav__icon"></i>
+                                <span class="nav__name">projects</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </div>
+        <main id="hook" class="home">
+            <div class="textBox">
+                <!-- <div class="spaceTop"></div> -->
+                <h1 class="title">&lt;mmikan/&gt;</h1>
+                <p class="aboutMe">
+                    Hello! I'm an italian student into computer science. I
+                    started with C++ but then I settled for my beloved java <3,
+                    and as the time passed I started working on minecraft
+                    plugins for small servers, it's been 1.5 years since I
+                    started an now I'm pretty confident with java and
+                    spigot/bukkit API. I'm also learning web development,
+                    studying canvas API with javascript and libraries such as
+                    react or vue.
+                </p>
+            </div>
+            <div id="imgBox" class="imageBox">
+                <canvas id="paper"></canvas>
+            </div>
+        </main>
+
+        <main id="skills" class="skills">
+            <article class="skill">
+                <canvas id="javaFlow"></canvas>
+                <h2>Java</h2>
+            </article>
+            <article class="skill">
+                <img src="" alt="Suca" />
+                <h3>Kotlin</h3>
+            </article>
+            <article class="skill">
+                <img src="" alt="Suca" />
+                <h3>Spigot</h3>
+            </article>
+            <article class="skill">
+                <img src="" alt="Suca" />
+                <h3>Javascript</h3>
+            </article>
+            <article class="skill">
+                <img src="" alt="Suca" />
+                <h3>React</h3>
+            </article>
+            <article class="skill">
+                <img src="" alt="Suca" />
+                <h3>SQL</h3>
+            </article>
+            <article class="skill">
+                <img src="" alt="Suca" />
+                <h3>Spigot</h3>
+            </article>
+        </main>
+
+        <img id="star" src="" alt="" />
+
+        <script src="./components/assetsSidebar/js/main.js"></script>
+        <script src="./components/FlowImage/Image.js"></script>
+        <script src="./components/FlowImage/script.js"></script>
+        <!-- <script src="./components/skills/appear.js"></script> -->
+        <script src="./scroll.js"></script>
+        <!-- <script src="./components/TypeWriter/typewriter.js"></script> -->
+        <!-- <script src="./components/DraggbleNavigationMenu/script.js"></script> -->
+    </body>
+</html>

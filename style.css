@@ -1,0 +1,231 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&display=swap");
+:root {
+    --background: #171717;
+    --sidebar: #0f0f0f;
+    --surface: #1d1d1d;
+    --primary: #bb86fc;
+    --primary-obf: #bb86fcc4;
+    --secondary: #02a68a;
+    --glow: #01806a;
+    --secondary-obf: #069486;
+    --onBackground: #e4e4e4;
+    --onSurface: #e7e7e7;
+    --onPrimary: #17101d;
+    --onSecondary: #000c0a;
+
+    --skills-background: #212121;
+
+    --glassySurface: #1d1d1dde;
+
+    --font: "Roboto", sans-serif;
+    --size-1: 35;
+
+    --top-bar-height: 100px;
+
+    --obf-gradient:
+        145deg, rgba(187, 134, 252, 0.45) 9%, rgba(29, 29, 29, 0.4) 42%;
+
+    font-family: "Roboto", sans-serif;
+}
+body {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    width: 100%;
+    min-height: 100vh;
+    padding-left: 4.5rem !important;
+}
+
+/*=============>Home<============*/
+
+.home {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    top: var(--header-height);
+    height: calc(100% - var(--header-height));
+    gap: 4rem;
+    height: 100vh;
+}
+
+.imageBox {
+    display: flex;
+    width: 50%;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+}
+
+.spaceTop {
+    /*padding-top: 160px;*/
+}
+
+.textBox {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: var(--onSurface);
+    width: calc(50% - 4rem);
+    height: 100%;
+}
+
+.title {
+    background-color: var(--secondary);
+    width: 100%;
+    font-size: 1.8em;
+    text-align: start;
+}
+
+.aboutMe {
+    margin: 1rem 2rem;
+    margin-right: 0;
+    font-size: 20px;
+}
+
+/*=============>Skills<============*/
+.skills {
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    padding: 2rem;
+    margin-top: 6rem;
+    min-height: 30vh;
+    justify-items: center;
+
+    background-color: var(--skills-background);
+}
+
+.skill {
+    width: 250px;
+    height: 300px;
+
+    border: 2px solid var(--onSurface);
+    border-radius: 12px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    opacity: 0;
+    transform: scale(0.5);
+    transition:
+        opacity 0.8s ease-out,
+        transform 0.8s ease-out;
+}
+
+.skill h2 {
+    z-index: 2;
+    position: absolute;
+    top: 60%;
+}
+
+.skill canvas {
+    width: 100%;
+    height: 100%;
+}
+
+.skill:hover {
+    animation: shake 3s infinite;
+}
+.skill.visible {
+    opacity: 1;
+    transform: scale(1);
+}
+.skill.invisible {
+    opacity: 0;
+    transform: scale(0.5);
+}
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: scale(0.5);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes shake {
+    0% {
+        transform: rotate(0deg) translateY(0px);
+    }
+    10% {
+        transform: rotate(3deg) translateY(-5px) translateX(-5px);
+    }
+    20% {
+        box-shadow: 0 0 30px 15px var(--glow);
+        transform: rotate(-3deg) translateX(5px);
+    }
+    25% {
+        transform: rotate(0deg) translateY(0px) translateX(0);
+    }
+    40% {
+        box-shadow: 0 0 0 0px var(--glow);
+    }
+    100% {
+        transform: rotate(0deg) translateY(0px) translateX(0);
+    }
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(10px);
+    }
+    100% {
+        transform: translateY(-20px); /* Spostamento più piccolo e in px */
+    }
+}
+
+@media screen and (max-width: 470px) {
+    .home {
+        gap: 10px;
+    }
+    .title {
+        z-index: 3;
+        text-align: center;
+        padding: 0 0rem;
+    }
+
+    .textBox {
+        width: 80%;
+    }
+
+    .aboutMe {
+        margin: 0;
+        font-size: 20;
+        max-height: 70%;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    body {
+        padding: 0 !important;
+    }
+}
+
+@media screen and (max-width: 730px) {
+    #paper {
+        left: 50% !important;
+        top: 25% !important;
+    }
+    .imageBox {
+        position: relative;
+        top: 2rem;
+        min-height: 50%;
+        width: 80%;
+    }
+    .home {
+        display: flex;
+        flex-direction: column-reverse;
+        height: auto;
+    }
+
+    .skills {
+        padding: 2rem 0;
+    }
+}
